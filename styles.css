@@ -115,3 +115,39 @@ p { margin: 0 0 14px; }
 .rows li span:last-child { color: var(--muted); white-space: nowrap; font-size: 15px; }
 
 footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--muted); font-size: 14px; }
+
+/* research project cards */
+.pgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+@media (max-width: 680px) { .pgrid { grid-template-columns: 1fr; } }
+.pcard { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius);
+  overflow: hidden; background: var(--bg); transition: box-shadow .2s, transform .2s; }
+.pcard:hover { box-shadow: 0 8px 24px rgba(15, 35, 60, .12); transform: translateY(-2px); }
+.pthumb { display: block; padding: 0; border: 0; border-bottom: 1px solid var(--line); background: #ffffff; cursor: zoom-in; }
+.pthumb img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; }
+.pbody { display: flex; flex-direction: column; gap: 6px; padding: 14px 18px 16px; flex: 1; }
+.pbody h3 { font-size: 17px; line-height: 1.35; margin: 2px 0 0; }
+.pbody p { font-size: 15.5px; margin: 0; color: var(--muted); }
+.pbody .venue { align-self: flex-start; }
+.ptags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 4px 0 0; padding: 0; }
+.ptags li { font-size: 12.5px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; }
+.more { align-self: flex-start; margin-top: auto; padding: 5px 12px; font: inherit; font-size: 14px; color: var(--accent);
+  background: transparent; border: 1px solid var(--accent); border-radius: 7px; cursor: pointer; }
+.more:hover { background: var(--accent); color: var(--bg); }
+.pcard .more { margin-top: 10px; }
+
+/* project detail pop-up */
+dialog { width: min(820px, 94vw); max-height: 92vh; padding: 22px 24px 20px; border: 1px solid var(--line);
+  border-radius: 14px; background: var(--bg); color: var(--text); box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+dialog::backdrop { background: rgba(10, 20, 35, .55); }
+dialog img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #ffffff;
+  border: 1px solid var(--line); border-radius: 10px; margin-bottom: 14px; }
+dialog h3 { font-family: var(--serif); font-size: 22px; margin: 8px 0 2px; }
+dialog .meta { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
+dialog ul { margin: 6px 0 14px; padding-left: 20px; }
+dialog li { margin: 4px 0; }
+dialog .credit { font-size: 13px; color: var(--muted); margin: -8px 0 10px; }
+dialog .close { position: absolute; top: 10px; right: 14px; border: 0; background: transparent; color: var(--muted);
+  font-size: 28px; line-height: 1; cursor: pointer; }
+dialog .close:hover { color: var(--text); }
+.pbody .venue, dialog .venue { display: inline-block; font-size: 13px; font-weight: 600; color: var(--accent);
+  background: var(--accent-soft); padding: 1px 9px; border-radius: 5px; }

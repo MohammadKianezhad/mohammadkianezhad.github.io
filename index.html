@@ -8,7 +8,7 @@
   <meta property="og:title" content="Mohammad Kianezhad | Machine Learning Researcher">
   <meta property="og:description" content="Ph.D. candidate at UC San Diego working on machine learning methods that learn reliably from limited data.">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=5">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%231f4e79'/><text x='50' y='64' font-size='42' text-anchor='middle' fill='white' font-family='Georgia'>MK</text></svg>">
 </head>
 <body>
@@ -18,8 +18,8 @@
     <a class="brand" href="#top">Mohammad Kianezhad</a>
     <ul>
       <li><a href="#about">About</a></li>
+      <li><a href="#projects">Research</a></li>
       <li><a href="#publications">Publications</a></li>
-      <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="assets/Mohammad_Kianezhad_CV.pdf">CV</a></li>
     </ul>
@@ -69,6 +69,104 @@
   </div>
 </section>
 
+<section id="projects">
+  <div class="wrap">
+    <h2>Research Projects</h2>
+    <div class="pgrid">
+      <article class="pcard">
+        <button class="pthumb" data-open="d-sml-pn" aria-label="Details: Statistical-Physics-Inspired Machine Learning"><img src="assets/projects/sml_pn.jpg" alt="Mean rank of SML-PN against reference models versus number of effective parameters" loading="lazy"></button>
+        <div class="pbody">
+          <span class="venue">ICLR 2027, under review</span>
+          <h3>Statistical-Physics-Inspired Machine Learning</h3>
+          <p>Predicts with the entropy-maximizing average over all parameter configurations of a network.</p>
+          <ul class="ptags"><li>Probabilistic ML</li><li>Data-efficient learning</li></ul>
+          <button class="more" data-open="d-sml-pn">Details</button>
+        </div>
+      </article>
+      <article class="pcard">
+        <button class="pthumb" data-open="d-symmetry" aria-label="Details: Deep Learning with a Suspected Symmetry"><img src="assets/projects/symmetry.svg" alt="Diagram: a small symmetric sub-network is lifted into a full network, then validation decides how symmetric to stay" loading="lazy"></button>
+        <div class="pbody">
+          <span class="venue">ICML 2027 submission</span>
+          <h3>Deep Learning with a Suspected Symmetry</h3>
+          <p>Uses a symmetry the data may only partly have, without changing the network&#x27;s architecture.</p>
+          <ul class="ptags"><li>Symmetry</li><li>Training methods</li></ul>
+          <button class="more" data-open="d-symmetry">Details</button>
+        </div>
+      </article>
+      <article class="pcard">
+        <button class="pthumb" data-open="d-kepler" aria-label="Details: LLM Agents for Scientific Equation Discovery"><img src="assets/projects/kepleragent.jpg" alt="KeplerAgent workflow: data, physics-guided LLM agent with physics tools and symbolic-regression engines, equation" loading="lazy"></button>
+        <div class="pbody">
+          <span class="venue">arXiv 2026</span>
+          <h3>LLM Agents for Scientific Equation Discovery</h3>
+          <p>KeplerAgent reasons like a scientist: it infers structure first, then searches for the equation.</p>
+          <ul class="ptags"><li>LLM agents</li><li>Tool use</li></ul>
+          <button class="more" data-open="d-kepler">Details</button>
+        </div>
+      </article>
+      <article class="pcard">
+        <button class="pthumb" data-open="d-entropic" aria-label="Details: Entropy-Based Data Consistency for Learned Image Reconstruction"><img src="assets/projects/entropic.svg" alt="Diagram: a learned prior network and an entropic data-consistency step alternate to reconstruct an image from measurements" loading="lazy"></button>
+        <div class="pbody">
+          <span class="venue">CVPR 2027, under review</span>
+          <h3>Entropy-Based Data Consistency for Learned Image Reconstruction</h3>
+          <p>A new data-consistency step that makes learned reconstruction more accurate and robust.</p>
+          <ul class="ptags"><li>Computer vision</li><li>Inverse problems</li></ul>
+          <button class="more" data-open="d-entropic">Details</button>
+        </div>
+      </article>
+      <article class="pcard">
+        <button class="pthumb" data-open="d-sml-scaling" aria-label="Details: Scaling Statistical-Physics-Inspired Learning to More Expressive Models"><img src="assets/projects/sml_scaling.svg" alt="Illustration: many parameter configurations fitted to training points and their average prediction" loading="lazy"></button>
+        <div class="pbody">
+          <span class="venue">In progress, target NeurIPS 2027</span>
+          <h3>Scaling Statistical-Physics-Inspired Learning to More Expressive Models</h3>
+          <p>Extending the framework from power-law networks to more expressive models.</p>
+          <ul class="ptags"><li>Probabilistic ML</li><li>Kernel methods</li></ul>
+          <button class="more" data-open="d-sml-scaling">Details</button>
+        </div>
+      </article>
+      <article class="pcard">
+        <button class="pthumb" data-open="d-symtransfer" aria-label="Details: Transferring Learned Symmetries to Scarce-Data Tasks"><img src="assets/projects/symtransfer.svg" alt="Diagram: a symmetry learned on a data-rich task is transferred to a scarce-data task" loading="lazy"></button>
+        <div class="pbody">
+          <span class="venue">In progress, target NeurIPS 2027</span>
+          <h3>Transferring Learned Symmetries to Scarce-Data Tasks</h3>
+          <p>Learn a symmetry once where data are plentiful, then reuse it where data are scarce.</p>
+          <ul class="ptags"><li>Transfer learning</li><li>Symmetry</li></ul>
+          <button class="more" data-open="d-symtransfer">Details</button>
+        </div>
+      </article>
+      <article class="pcard">
+        <button class="pthumb" data-open="d-rl" aria-label="Details: Reinforcement-Learning Fine-Tuning of Small Language Models"><img src="assets/projects/rl_finetuning.svg" alt="Bar chart: GSM8K accuracy of Phi-2 rises from 24.9% to 67.5% with curriculum, LoRA and GRPO, above Llama-2-13B" loading="lazy"></button>
+        <div class="pbody">
+          <span class="venue">Project</span>
+          <h3>Reinforcement-Learning Fine-Tuning of Small Language Models</h3>
+          <p>Curriculum learning, LoRA and GRPO lift a 2.7B model above a 13B one on math reasoning.</p>
+          <ul class="ptags"><li>LLMs</li><li>RL fine-tuning</li></ul>
+          <button class="more" data-open="d-rl">Details</button>
+        </div>
+      </article>
+      <article class="pcard">
+        <button class="pthumb" data-open="d-atom" aria-label="Details: Graph Neural Network Surrogates for Physical Simulation"><img src="assets/projects/atomgraphnet.svg" alt="Diagram: atoms as a graph, a router and three expert networks predicting next positions" loading="lazy"></button>
+        <div class="pbody">
+          <span class="venue">Project</span>
+          <h3>Graph Neural Network Surrogates for Physical Simulation</h3>
+          <p>AtomGraphNet predicts how atoms move under loading, as a fast surrogate for simulation.</p>
+          <ul class="ptags"><li>Graph neural networks</li><li>Mixture of experts</li></ul>
+          <button class="more" data-open="d-atom">Details</button>
+        </div>
+      </article>
+      <article class="pcard">
+        <button class="pthumb" data-open="d-clustered" aria-label="Details: Clustered Deep-Network Surrogates for Physical Simulation"><img src="assets/projects/clustered.svg" alt="Diagram: simulation data clustered into regimes, one deep network per regime, combined into a fast surrogate" loading="lazy"></button>
+        <div class="pbody">
+          <span class="venue">Int. J. Mech. Sci. 2023</span>
+          <h3>Clustered Deep-Network Surrogates for Physical Simulation</h3>
+          <p>One expert network per regime replaces an expensive simulator at far lower cost.</p>
+          <ul class="ptags"><li>Mixture of experts</li><li>Surrogate models</li></ul>
+          <button class="more" data-open="d-clustered">Details</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section id="publications">
   <div class="wrap">
     <h2>Publications and Preprints</h2>
@@ -113,33 +211,6 @@
   </div>
 </section>
 
-<section id="projects">
-  <div class="wrap">
-    <h2>Current and Other Projects</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Scaling Statistical-Physics-Inspired Learning to More Expressive Models</h3>
-        <div class="meta">In progress, with Prof. Yu Qiao</div>
-        <p>Extending our framework from power-law networks to more expressive models with trainable, adjustable kernels.</p>
-      </div>
-      <div class="card">
-        <h3>Transferring Learned Symmetries to Scarce-Data Tasks</h3>
-        <div class="meta">In progress</div>
-        <p>Discovering a symmetry where data are plentiful, turning it into exact invariants, and transferring it to new tasks with few samples or out-of-range inputs.</p>
-      </div>
-      <div class="card">
-        <h3>Reinforcement-Learning Fine-Tuning of Small Language Models</h3>
-        <div class="meta">With Nevasini Sasikumar and Har Simrat Singh</div>
-        <p>Curriculum learning, LoRA and GRPO with process supervision raised Phi-2 on GSM8K from 63.3% (LoRA alone) to 67.5%, above Llama-2-13B.</p>
-      </div>
-      <div class="card">
-        <h3>Graph Neural Network Surrogates for Physical Simulation</h3>
-        <div class="meta">With Dr. Ehsan Haghighat and Omid Rezaei</div>
-        <p>A graph neural network with a mixture of experts that predicts how atoms move under loading, trained with error injection for stable long rollouts on multiple GPUs.</p>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section id="experience">
   <div class="wrap">
@@ -162,9 +233,107 @@
 
 </main>
 
+<dialog id="d-sml-pn" aria-labelledby="t-sml-pn">
+  <button class="close" aria-label="Close">&times;</button>
+  <img src="assets/projects/sml_pn.jpg" alt="Mean rank of SML-PN against reference models versus number of effective parameters">
+  
+  <span class="venue">ICLR 2027, under review</span>
+  <h3 id="t-sml-pn">Statistical-Physics-Inspired Machine Learning</h3>
+  <p class="meta">with Prof. Yu Qiao</p>
+  <ul><li>Training samples act as constraints, so the number of unknowns grows with the data, not the model.</li><li>In closed form on power-law networks, it ranks first against 19 strong baselines on standardized function benchmarks.</li><li>Beats most of them on 848 real-world datasets and stays robust to noise, irrelevant features and contaminated data.</li></ul>
+  <div class="links"><a class="btn" href="https://openreview.net/forum?id=2iq2rcBQWc">OpenReview</a></div>
+</dialog>
+<dialog id="d-symmetry" aria-labelledby="t-symmetry">
+  <button class="close" aria-label="Close">&times;</button>
+  <img src="assets/projects/symmetry.svg" alt="Diagram: a small symmetric sub-network is lifted into a full network, then validation decides how symmetric to stay">
+  
+  <span class="venue">ICML 2027 submission</span>
+  <h3 id="t-symmetry">Deep Learning with a Suspected Symmetry</h3>
+  
+  <ul><li>Starts training from a small sub-network that respects the suspected symmetry.</li><li>Moves the solution exactly into the full network, then keeps training from there.</li><li>Validation decides how far the model moves away from the symmetry. Details will follow after the review period.</li></ul>
+  <div class="links"></div>
+</dialog>
+<dialog id="d-kepler" aria-labelledby="t-kepler">
+  <button class="close" aria-label="Close">&times;</button>
+  <img src="assets/projects/kepleragent.jpg" alt="KeplerAgent workflow: data, physics-guided LLM agent with physics tools and symbolic-regression engines, equation">
+  <p class="credit">Figure from the paper (Yang et al., 2026).</p>
+  <span class="venue">arXiv 2026</span>
+  <h3 id="t-kepler">LLM Agents for Scientific Equation Discovery</h3>
+  <p class="meta">with Jianke Yang, Ohm Venkatachalam, Sharvaree Vadgama and Prof. Rose Yu</p>
+  <ul><li>The agent calls physics-based tools to infer structure such as symmetries from the data.</li><li>It uses that structure to configure symbolic-regression engines (PySINDy, PySR).</li><li>Substantially higher symbolic accuracy and robustness to noise than LLM and classical baselines.</li></ul>
+  <div class="links"><a class="btn" href="https://arxiv.org/abs/2602.12259">arXiv</a></div>
+</dialog>
+<dialog id="d-entropic" aria-labelledby="t-entropic">
+  <button class="close" aria-label="Close">&times;</button>
+  <img src="assets/projects/entropic.svg" alt="Diagram: a learned prior network and an entropic data-consistency step alternate to reconstruct an image from measurements">
+  
+  <span class="venue">CVPR 2027, under review</span>
+  <h3 id="t-entropic">Entropy-Based Data Consistency for Learned Image Reconstruction</h3>
+  <p class="meta">with Prof. Yu Qiao</p>
+  <ul><li>Replaces the usual data-consistency step inside learned reconstruction networks.</li><li>Improves accuracy and robustness to measurement settings never seen in training.</li><li>Details will follow after the review period.</li></ul>
+  <div class="links"></div>
+</dialog>
+<dialog id="d-sml-scaling" aria-labelledby="t-sml-scaling">
+  <button class="close" aria-label="Close">&times;</button>
+  <img src="assets/projects/sml_scaling.svg" alt="Illustration: many parameter configurations fitted to training points and their average prediction">
+  
+  <span class="venue">In progress, target NeurIPS 2027</span>
+  <h3 id="t-sml-scaling">Scaling Statistical-Physics-Inspired Learning to More Expressive Models</h3>
+  <p class="meta">with Prof. Yu Qiao</p>
+  <ul><li>Builds on the statistical-physics-inspired framework above.</li><li>Uses trainable, adjustable kernels to reach more expressive models.</li><li>Work in progress.</li></ul>
+  <div class="links"></div>
+</dialog>
+<dialog id="d-symtransfer" aria-labelledby="t-symtransfer">
+  <button class="close" aria-label="Close">&times;</button>
+  <img src="assets/projects/symtransfer.svg" alt="Diagram: a symmetry learned on a data-rich task is transferred to a scarce-data task">
+  
+  <span class="venue">In progress, target NeurIPS 2027</span>
+  <h3 id="t-symtransfer">Transferring Learned Symmetries to Scarce-Data Tasks</h3>
+  
+  <ul><li>Discovers a symmetry on a data-rich task without being told its type.</li><li>Turns it into exact invariants and passes them to a new task as a constraint.</li><li>Aims at tasks with few samples and inputs outside the training range.</li></ul>
+  <div class="links"></div>
+</dialog>
+<dialog id="d-rl" aria-labelledby="t-rl">
+  <button class="close" aria-label="Close">&times;</button>
+  <img src="assets/projects/rl_finetuning.svg" alt="Bar chart: GSM8K accuracy of Phi-2 rises from 24.9% to 67.5% with curriculum, LoRA and GRPO, above Llama-2-13B">
+  
+  <span class="venue">Project</span>
+  <h3 id="t-rl">Reinforcement-Learning Fine-Tuning of Small Language Models</h3>
+  <p class="meta">with Nevasini Sasikumar and Har Simrat Singh</p>
+  <ul><li>Combines curriculum learning, LoRA adapters and GRPO with process supervision.</li><li>Raises Phi-2 accuracy on GSM8K from 63.3% (LoRA alone) to 67.5%, above Llama-2-13B (63.7%).</li><li>LoRA comes within 0.8 points of full fine-tuning with less than half the memory.</li></ul>
+  <div class="links"></div>
+</dialog>
+<dialog id="d-atom" aria-labelledby="t-atom">
+  <button class="close" aria-label="Close">&times;</button>
+  <img src="assets/projects/atomgraphnet.svg" alt="Diagram: atoms as a graph, a router and three expert networks predicting next positions">
+  
+  <span class="venue">Project</span>
+  <h3 id="t-atom">Graph Neural Network Surrogates for Physical Simulation</h3>
+  <p class="meta">with Dr. Ehsan Haghighat and Omid Rezaei</p>
+  <ul><li>A graph neural network trained on high-fidelity simulation data.</li><li>A mixture of experts handles the different regimes of motion.</li><li>Errors injected during training keep long rollouts stable; multi-GPU, mixed-precision training.</li></ul>
+  <div class="links"></div>
+</dialog>
+<dialog id="d-clustered" aria-labelledby="t-clustered">
+  <button class="close" aria-label="Close">&times;</button>
+  <img src="assets/projects/clustered.svg" alt="Diagram: simulation data clustered into regimes, one deep network per regime, combined into a fast surrogate">
+  
+  <span class="venue">Int. J. Mech. Sci. 2023</span>
+  <h3 id="t-clustered">Clustered Deep-Network Surrogates for Physical Simulation</h3>
+  <p class="meta">with Prof. Amir R. Khoei</p>
+  <ul><li>Unsupervised clustering separates the data into behavioral regimes.</li><li>A separate deep network learns each regime, and each input is routed to its network.</li><li>Replaces an expensive simulator inside a larger solver at orders-of-magnitude lower cost.</li></ul>
+  <div class="links"><a class="btn" href="https://doi.org/10.1016/j.ijmecsci.2022.107858">Paper</a></div>
+</dialog>
+
 <footer>
   <div class="wrap">© 2026 Mohammad Kianezhad · <a href="mailto:kianezhad@ucsd.edu">kianezhad@ucsd.edu</a> · Last updated November 2026</div>
 </footer>
 
+<script>
+document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => document.getElementById(b.dataset.open).showModal()));
+document.querySelectorAll('dialog').forEach(d => {
+  d.querySelector('.close').addEventListener('click', () => d.close());
+  d.addEventListener('click', ev => { if (ev.target === d) d.close(); });
+});
+</script>
 </body>
 </html>
