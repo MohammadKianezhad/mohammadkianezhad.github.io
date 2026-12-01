@@ -10,5 +10,3 @@ A single static page: plain HTML and CSS, no build step.
 | `styles.css` | layout and colors (light and dark mode follow the visitor's system setting) |
 | `assets/Mohammad_Kianezhad_CV.pdf` | CV |
 | `assets/photo.jpg` | profile photo |
-
-Preview locally with `python3 -m http.server 8765` in this folder, then open <http://localhost:8765>.
