@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammad Kianezhad | Machine Learning Researcher</title>
+  <meta name="description" content="Mohammad Kianezhad, Ph.D. candidate at UC San Diego: machine learning research on data-efficient learning, probabilistic ML, large language models and agentic AI.">
+  <meta property="og:title" content="Mohammad Kianezhad | Machine Learning Researcher">
+  <meta property="og:description" content="Ph.D. candidate at UC San Diego working on machine learning methods that learn reliably from limited data.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%231f4e79'/><text x='50' y='64' font-size='42' text-anchor='middle' fill='white' font-family='Georgia'>MK</text></svg>">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Mohammad Kianezhad</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="assets/Mohammad_Kianezhad_CV.pdf">CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap grid">
+    <img class="photo" src="assets/photo.jpg?v=2" alt="Mohammad Kianezhad" width="168" height="168">
+    <div>
+      <h1>Mohammad Kianezhad</h1>
+      <p class="role">Ph.D. Candidate, UC San Diego</p>
+      <ul class="tags">
+        <li>Data-Efficient Learning</li><li>Large Language Models</li><li>Agentic AI</li><li>Probabilistic ML</li>
+        <li>Scientific ML</li><li>Graph Neural Networks</li><li>Mixture of Experts</li>
+      </ul>
+      <div class="links">
+        <a class="btn primary" href="assets/Mohammad_Kianezhad_CV.pdf">CV (PDF)</a>
+        <a class="btn" href="mailto:kianezhad@ucsd.edu">Email</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=ndIdMqAAAAAJ">Google Scholar</a>
+        <a class="btn" href="https://www.linkedin.com/in/mohammad-kianezhad">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p class="lead">Mohammad Kianezhad is a Ph.D. candidate at UC San Diego working on machine learning methods that stay accurate when data are scarce. He enjoys recognizing what current methods are missing and turning those gaps into practical solutions, moving easily between theory, implementation and large-scale experiments.</p>
+    <p>His research spans probabilistic and statistical-physics-inspired learning, training methods that use symmetry as a flexible prior, large language models and LLM agents, graph neural networks, and mixture-of-experts models. He is equally comfortable leading a research project independently or contributing within a collaborative team.</p>
+    <p class="note">Mohammad is looking for <b>research internships in 2027</b> (summer or longer) in machine learning, LLMs and AI for science. Please feel free to <a href="mailto:kianezhad@ucsd.edu">get in touch</a>.</p>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <h2>News</h2>
+    <ul class="news">
+      <li><time>Nov 2026</time><span>A paper on learned image reconstruction is under review at <b>CVPR 2027</b>.</span></li>
+      <li><time>Fall 2026</time><span>The statistical-physics-inspired framework of machine learning is under review at <b>ICLR 2027</b>.</span></li>
+      <li><time>Jun 2026</time><span>Completed an M.S. at UC San Diego.</span></li>
+      <li><time>Feb 2026</time><span>KeplerAgent, an LLM agent for equation discovery with Prof. Rose Yu's group, is on <a href="https://arxiv.org/abs/2602.12259">arXiv</a>.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="wrap">
+    <h2>Publications and Preprints</h2>
+
+    <div class="pub">
+      <div class="title">A Statistical-Physics-Inspired Framework of Machine Learning</div>
+      <div class="authors"><b>Mohammad Kianezhad</b>, Yu Qiao</div>
+      <div><span class="venue">ICLR 2027, under review</span></div>
+      <p class="tldr">Predicts with the entropy-maximizing average over all parameter configurations of a network, so the number of unknowns grows with the data, not the model. Ranks first against 19 strong baselines on function benchmarks and beats most of them on 848 real-world datasets.</p>
+      <div class="plinks"><a href="https://openreview.net/forum?id=2iq2rcBQWc">OpenReview</a></div>
+    </div>
+
+    <div class="pub">
+      <div class="title">Entropy-Based Data Consistency for Learned Image Reconstruction</div>
+      <div class="authors"><b>Mohammad Kianezhad</b>, Yu Qiao</div>
+      <div><span class="venue">CVPR 2027, under review</span></div>
+      <p class="tldr">A new data-consistency step for learned image reconstruction networks that improves accuracy and robustness to unseen measurement settings. Details will follow after the review period.</p>
+    </div>
+
+    <div class="pub">
+      <div class="title">Deep Learning with a Suspected Symmetry</div>
+      <div class="authors"><b>Mohammad Kianezhad</b></div>
+      <div><span class="venue">ICML 2027 submission</span></div>
+      <p class="tldr">A training method that uses a symmetry the data may only partly have, without changing the network's architecture. Details will follow after the review period.</p>
+    </div>
+
+    <div class="pub">
+      <div class="title">Think like a Scientist: Physics-guided LLM Agent for Equation Discovery</div>
+      <div class="authors">Jianke Yang, Ohm Venkatachalam, <b>Mohammad Kianezhad</b>, Sharvaree Vadgama, Rose Yu</div>
+      <div><span class="venue">arXiv 2026</span></div>
+      <p class="tldr">KeplerAgent infers physical structure such as symmetries with physics-based tools, then uses it to configure symbolic-regression engines; substantially higher symbolic accuracy and robustness to noise than LLM and classical baselines.</p>
+      <div class="plinks"><a href="https://arxiv.org/abs/2602.12259">arXiv</a></div>
+    </div>
+
+    <div class="pub">
+      <div class="title">A Machine Learning-Based Atomistic-Continuum Multiscale Technique for Modeling the Mechanical Behavior of Ni<sub>3</sub>Al</div>
+      <div class="authors">Amir R. Khoei, <b>Mohammad Kianezhad</b></div>
+      <div><span class="venue">Int. J. Mech. Sci. 2023</span></div>
+      <p class="tldr">Clusters high-fidelity simulation data into regimes and trains one deep network per regime, replacing an expensive simulator at far lower cost.</p>
+      <div class="plinks"><a href="https://doi.org/10.1016/j.ijmecsci.2022.107858">Paper</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Current and Other Projects</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Scaling Statistical-Physics-Inspired Learning to More Expressive Models</h3>
+        <div class="meta">In progress, with Prof. Yu Qiao</div>
+        <p>Extending our framework from power-law networks to more expressive models with trainable, adjustable kernels.</p>
+      </div>
+      <div class="card">
+        <h3>Transferring Learned Symmetries to Scarce-Data Tasks</h3>
+        <div class="meta">In progress</div>
+        <p>Discovering a symmetry where data are plentiful, turning it into exact invariants, and transferring it to new tasks with few samples or out-of-range inputs.</p>
+      </div>
+      <div class="card">
+        <h3>Reinforcement-Learning Fine-Tuning of Small Language Models</h3>
+        <div class="meta">With Nevasini Sasikumar and Har Simrat Singh</div>
+        <p>Curriculum learning, LoRA and GRPO with process supervision raised Phi-2 on GSM8K from 63.3% (LoRA alone) to 67.5%, above Llama-2-13B.</p>
+      </div>
+      <div class="card">
+        <h3>Graph Neural Network Surrogates for Physical Simulation</h3>
+        <div class="meta">With Dr. Ehsan Haghighat and Omid Rezaei</div>
+        <p>A graph neural network with a mixture of experts that predicts how atoms move under loading, trained with error injection for stable long rollouts on multiple GPUs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Education</h2>
+    <ul class="rows">
+      <li><span><b>Ph.D. Candidate</b>, UC San Diego</span><span>2023 – expected 2028</span></li>
+      <li><span><b>M.S.</b>, UC San Diego, Halıcıoğlu Data Science Institute</span><span>2024 – 2026</span></li>
+      <li><span><b>M.Sc.</b>, Sharif University of Technology</span><span>2019 – 2022</span></li>
+      <li><span><b>B.Sc.</b>, Babol Noshirvani University of Technology</span><span>2015 – 2019</span></li>
+    </ul>
+    <h2 style="margin-top:28px">Teaching, Leadership and Honors</h2>
+    <ul class="rows">
+      <li><span><b>Lead Teaching Assistant</b>, UC San Diego: the department's only Lead TA; trains new TAs</span><span>2026 – present</span></li>
+      <li><span><b>Teaching Assistant</b>, UC San Diego: 11 undergraduate courses</span><span>2024 – 2026</span></li>
+      <li><span><b>Principal investigator</b>, NSF ACCESS supercomputing allocation</span><span>2024 – present</span></li>
+      <li><span><b>UC San Diego Graduate Distinguished Fellowship</b></span><span>2023</span></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Mohammad Kianezhad · <a href="mailto:kianezhad@ucsd.edu">kianezhad@ucsd.edu</a> · Last updated November 2026</div>
+</footer>
+
+</body>
+</html>
