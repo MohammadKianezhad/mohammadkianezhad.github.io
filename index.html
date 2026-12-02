@@ -8,7 +8,7 @@
   <meta property="og:title" content="Mohammad Kianezhad | Machine Learning Researcher">
   <meta property="og:description" content="Ph.D. candidate at UC San Diego working on machine learning methods that learn reliably from limited data.">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%231f4e79'/><text x='50' y='64' font-size='42' text-anchor='middle' fill='white' font-family='Georgia'>MK</text></svg>">
 </head>
 <body>
@@ -348,7 +348,11 @@
 </footer>
 
 <script>
-document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => document.getElementById(b.dataset.open).showModal()));
+// a click anywhere on a project card opens its details
+document.querySelectorAll('.pcard').forEach(card => {
+  const d = document.getElementById(card.querySelector('[data-open]').dataset.open);
+  card.addEventListener('click', () => { if (!d.open) d.showModal(); });
+});
 document.querySelectorAll('dialog').forEach(d => {
   d.querySelector('.close').addEventListener('click', () => d.close());
   d.addEventListener('click', ev => { if (ev.target === d) d.close(); });

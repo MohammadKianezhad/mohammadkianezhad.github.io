@@ -120,9 +120,9 @@ footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--m
 .pgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
 @media (max-width: 680px) { .pgrid { grid-template-columns: 1fr; } }
 .pcard { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius);
-  overflow: hidden; background: var(--bg); transition: box-shadow .2s, transform .2s; }
+  overflow: hidden; background: var(--bg); transition: box-shadow .2s, transform .2s; cursor: pointer; }
 .pcard:hover { box-shadow: 0 8px 24px rgba(15, 35, 60, .12); transform: translateY(-2px); }
-.pthumb { display: block; padding: 0; border: 0; border-bottom: 1px solid var(--line); background: #ffffff; cursor: zoom-in; }
+.pthumb { display: block; padding: 0; border: 0; border-bottom: 1px solid var(--line); background: #ffffff; cursor: pointer; }
 .pthumb img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; }
 .pbody { display: flex; flex-direction: column; gap: 6px; padding: 14px 18px 16px; flex: 1; }
 .pbody h3 { font-size: 17px; line-height: 1.35; margin: 2px 0 0; }
@@ -139,6 +139,12 @@ footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--m
 dialog { width: min(820px, 94vw); max-height: 92vh; padding: 22px 24px 20px; border: 1px solid var(--line);
   border-radius: 14px; background: var(--bg); color: var(--text); box-shadow: 0 20px 60px rgba(0,0,0,.25); }
 dialog::backdrop { background: rgba(10, 20, 35, .55); }
+/* the details open with a short zoom from the card size */
+dialog[open] { animation: pop .22s ease-out; }
+dialog[open]::backdrop { animation: fade .22s ease-out; }
+@keyframes pop { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: none; } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { dialog[open], dialog[open]::backdrop { animation: none; } }
 dialog img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #ffffff;
   border: 1px solid var(--line); border-radius: 10px; margin-bottom: 14px; }
 dialog h3 { font-family: var(--serif); font-size: 22px; margin: 8px 0 2px; }
